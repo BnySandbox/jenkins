@@ -110,7 +110,7 @@ THE SOFTWARE.
       <dependency>
         <groupId>org.jenkins-ci.plugins.workflow</groupId>
         <artifactId>workflow-api</artifactId>
-        <version>1283.v99c10937efcb_</version>
+        <version>1398.v67030756d3fb_</version>
       </dependency>
       <dependency>
         <!-- Required by plugin-util-api -->
